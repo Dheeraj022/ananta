@@ -14,8 +14,8 @@ export const siteConfig = {
   bookingNotice:
     "Enquiry submission does not confirm a booking. Final availability, pricing, payment and reservation confirmation must be obtained directly from the relevant hotel.",
   contact: {
-    phone: "+91 92790 22649",
-    phoneRaw: "+919279022649",
+    phone: "+91 62673 90465",
+    phoneRaw: "+916267390465",
     email: "info@guest-assist.com",
     hours: "Monday – Saturday: 9:00 AM – 8:00 PM IST",
     address: "BASEMENT, 159-C, New Friends Colony, Sarai Jullena, New Delhi, South East Delhi, Delhi, 110025",
